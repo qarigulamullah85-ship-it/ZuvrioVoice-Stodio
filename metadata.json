@@ -1,0 +1,6 @@
+{
+  "name": "Zuvrio Voice Studio",
+  "description": "Professional AI-powered Urdu Text-to-Speech web application designed exclusively for the Zuvrio animated series, generating high-quality child voices for the seven official Zuvrio characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
